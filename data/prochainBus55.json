@@ -1,1 +1,1 @@
-{"ok":false,"routeId":"55","stopId":"52103","generatedAtUnix":1797488164,"error":"Upstream error 504"}
+{"ok":true,"routeId":"55","stopId":"52103","generatedAtUnix":1797514063,"error":null,"message":"OK","nextBusMinutes":9,"nextBus2Minutes":39,"nextBus3Minutes":56,"departureTimeUnix":1797514604,"departure2TimeUnix":1797516404,"departure3TimeUnix":1797517424,"feedTimestampUnix":1797514050,"feedAgeSeconds":13}
