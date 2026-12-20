@@ -133,6 +133,69 @@ UID:03CB87B5-1CDF-41E1-A92C-3618E82514A2
 URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
+ATTENDEE;CN=forzede@gmail.com;CUTYPE=UNKNOWN;EMAIL=forzede@gmail.com;PART
+ STAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;SCHEDULE-AGENT=NONE:mai
+ lto:forzede@gmail.com
+CLASS:PUBLIC
+DESCRIPTION;LANGUAGE=fr-FR:\n____________________________________________
+ ____________________________________\nRéunion Microsoft Teams\nRejoindre
+  : https://teams.microsoft.com/meet/270095121551340?p=wdPMlaRygjI55W7VBw
+ \nNuméro de réunion : 270 095 121 551 340\nCode secret : Sk7RW3eh\n_____
+ ___________________________\nBesoin d'aide ?<https://aka.ms/JoinTeamsMee
+ ting?omkt=fr-FR> | Référence système<https://teams.microsoft.com/l/meetu
+ p-join/19%3ameeting_ZTRhYTYyOGUtZTM4Zi00NDNkLWIwYzQtZWIzYjQ2ZGM4NjU0%40t
+ hread.v2/0?context=%7b%22Tid%22%3a%22e3ffb034-b2db-4749-a29d-64f809d87ea
+ c%22%2c%22Oid%22%3a%2254d43a93-21fe-4fb2-8b36-731b08044c32%22%7d>\nPour 
+ les organisateurs : Options de réunion<https://teams.microsoft.com/meeti
+ ngOptions/?organizerId=54d43a93-21fe-4fb2-8b36-731b08044c32&tenantId=e3f
+ fb034-b2db-4749-a29d-64f809d87eac&threadId=19_meeting_ZTRhYTYyOGUtZTM4Zi
+ 00NDNkLWIwYzQtZWIzYjQ2ZGM4NjU0@thread.v2&messageId=0&language=fr-FR>\n__
+ ________________________________________________________________________
+ ______\n
+DTEND;TZID=America/Toronto:20261221T110000
+DTSTAMP:20261220T153222Z
+DTSTART;TZID=America/Toronto:20261221T100000
+LAST-MODIFIED:20261218T185347Z
+LOCATION;LANGUAGE=fr-FR:Réunion Microsoft Teams
+ORGANIZER;CN=Anne-Marie Martino;EMAIL=annemarie@realta.ca;SCHEDULE-AGENT=
+ NONE:mailto:annemarie@realta.ca
+PRIORITY:5
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY;LANGUAGE=fr-FR:Rencontre immobilière 
+UID:040000008200E00074C5B7101A82E008000000007EE4EB1B218FDD010000000000000
+ 000100000009073EC4D117E0E49857E83C4F6F7659D
+X-MICROSOFT-CDO-APPT-SEQUENCE:1
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-OWNERAPPTID:2125240149
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-ISRESPONSEREQUESTED:TRUE
+X-MICROSOFT-LOCATIONDISPLAYNAME:Réunion Microsoft Teams
+X-MICROSOFT-LOCATIONS:[{"DisplayName":"Réunion Microsoft Teams"\,"Locatio
+ nAnnotation":""\,"LocationUri":""\,"LocationStreet":""\,"LocationCity":"
+ "\,"LocationState":""\,"LocationCountry":""\,"LocationPostalCode":""\,"L
+ ocationFullAddress":""}]
+X-MICROSOFT-LOCATIONSOURCE:None
+X-MICROSOFT-ONLINEMEETINGINFORMATION:{"OnlineMeetingChannelId":null\,"Onl
+ ineMeetingProvider":3}
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-SCHEDULINGSERVICEUPDATEURL:https://api.scheduler.teams.micros
+ oft.com/teams/e3ffb034-b2db-4749-a29d-64f809d87eac/54d43a93-21fe-4fb2-8b
+ 36-731b08044c32/19_meeting_ZTRhYTYyOGUtZTM4Zi00NDNkLWIwYzQtZWIzYjQ2ZGM4N
+ jU0@thread.v2/0
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.microsoft.com/l/meetup-joi
+ n/19%3ameeting_ZTRhYTYyOGUtZTM4Zi00NDNkLWIwYzQtZWIzYjQ2ZGM4NjU0%40thread
+ .v2/0?context=%7b%22Tid%22%3a%22e3ffb034-b2db-4749-a29d-64f809d87eac%22%
+ 2c%22Oid%22%3a%2254d43a93-21fe-4fb2-8b36-731b08044c32%22%7d
+X-MICROSOFT-SKYPETEAMSPROPERTIES:{"cid":"19:meeting_ZTRhYTYyOGUtZTM4Zi00N
+ DNkLWIwYzQtZWIzYjQ2ZGM4NjU0@thread.v2"\,"rid":0\,"mid":0\,"uid":null\,"p
+ rivate":true\,"type":0}
+END:VEVENT
+BEGIN:VEVENT
 ATTENDEE;CN="Dorian Sauzède";CUTYPE=UNKNOWN;EMAIL=dorian.sauzede@gmail.co
  m;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-AGENT=NONE:mailto:dori
  an.sauzede@gmail.com
