@@ -196,6 +196,62 @@ X-MICROSOFT-SKYPETEAMSPROPERTIES:{"cid":"19:meeting_ZTRhYTYyOGUtZTM4Zi00N
  rivate":true\,"type":0}
 END:VEVENT
 BEGIN:VEVENT
+ATTENDEE;CN=forzede@gmail.com;CUTYPE=UNKNOWN;EMAIL=forzede@gmail.com;PART
+ STAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;SCHEDULE-AGENT=NONE:mai
+ lto:forzede@gmail.com
+CLASS:PUBLIC
+DESCRIPTION;LANGUAGE=en-US:Évaluation préliminaire de votre capacité d'em
+ prunt\n\n\n\n___________________________________________________________
+ _____________________\nMicrosoft Teams meeting\nJoin on your computer\, 
+ mobile app or room device\nClick here to join the meeting<https://teams.
+ live.com/meet/9338162638376?p=x7E1Zfh4Czv4Anaa0M>\nMeeting ID: 933 816 2
+ 63 837 6\nPasscode: Vi7fN2\nDownload Teams<https://www.microsoft.com/en-
+ us/microsoft-teams/download-app> | Join on the web<https://www.microsoft
+ .com/microsoft-teams/join-a-meeting>\nLearn More<https://aka.ms/JoinTeam
+ sFreeMeeting> | Meeting options<https://teams.live.com/meetingOptions/me
+ etings/9338162638376/view?localeCode=en-US>\n___________________________
+ _____________________________________________________\n
+DTEND;TZID=America/Toronto:20261230T164500
+DTSTAMP:20261230T211028Z
+DTSTART;TZID=America/Toronto:20261230T161500
+LAST-MODIFIED:20261230T204203Z
+LOCATION;LANGUAGE=en-US:Microsoft Teams Meeting
+ORGANIZER;CN=Chafic Zakaria;EMAIL=chafic7@hotmail.com;SCHEDULE-AGENT=NONE
+ :mailto:chafic7@hotmail.com
+PRIORITY:5
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY;LANGUAGE=en-US:Préqualification hypothécaire - William Fortin et 
+ Dorian
+UID:040000008200E00074C5B7101A82E00800000000849BA4399E98DD010000000000000
+ 00010000000E9E36F3D8BDD1E41AFB7F2448B8FFD90
+X-MICROSOFT-CDO-APPT-SEQUENCE:1
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-OWNERAPPTID:2125264345
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-ISRESPONSEREQUESTED:TRUE
+X-MICROSOFT-LOCATIONDISPLAYNAME:Microsoft Teams Meeting
+X-MICROSOFT-LOCATIONS:[{"DisplayName":"Microsoft Teams Meeting"\,"Locatio
+ nAnnotation":""\,"LocationUri":""\,"LocationStreet":""\,"LocationCity":"
+ "\,"LocationState":""\,"LocationCountry":""\,"LocationPostalCode":""\,"L
+ ocationFullAddress":""}]
+X-MICROSOFT-LOCATIONSOURCE:None
+X-MICROSOFT-ONLINEMEETINGINFORMATION:{"OnlineMeetingChannelId":null\,"Onl
+ ineMeetingProvider":3}
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-SCHEDULINGSERVICEUPDATEURL:https://api.scheduler.teams.micros
+ oft.com/teamsforlife/9338162638376
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.live.com/meet/933816263837
+ 6?p=x7E1Zfh4Czv4Anaa0M
+X-MICROSOFT-SKYPETEAMSPROPERTIES:{"cid":"19:meeting_NTE0OTEyOTktZmY0ZS00Z
+ mFmLThlYWEtZDE5ZDBmNWU1Y2Ni@thread.v2"\,"rid":0\,"mid":0\,"uid":null\,"p
+ rivate":true\,"type":0\,"ct":null\,"btid":null}
+END:VEVENT
+BEGIN:VEVENT
 ATTENDEE;CN="Dorian Sauzède";CUTYPE=UNKNOWN;EMAIL=dorian.sauzede@gmail.co
  m;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;SCHEDULE-AGENT=NONE:mailto:dori
  an.sauzede@gmail.com
@@ -1941,11 +1997,11 @@ X-APPLE-CREATOR-TEAM-IDENTITY:0000000000
 END:VEVENT
 BEGIN:VEVENT
 CREATED:20261229T151230Z
-DTEND;TZID=America/Toronto:20261230T150000
-DTSTAMP:20261229T151231Z
-DTSTART;TZID=America/Toronto:20261230T140000
-LAST-MODIFIED:20261229T151230Z
-SEQUENCE:0
+DTEND;TZID=America/Toronto:20261231T150000
+DTSTAMP:20261230T194208Z
+DTSTART;TZID=America/Toronto:20261231T140000
+LAST-MODIFIED:20261230T194207Z
+SEQUENCE:1
 SUMMARY:RDV RAYA VACCINS
 UID:27EC2489-5E5F-4C62-B0CF-CDACDF702315
 X-APPLE-CREATOR-IDENTITY:com.apple.mobilecal
